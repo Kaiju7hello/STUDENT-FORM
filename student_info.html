@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title> 
+    <link rel="stylesheet" href="student_info.css">
+</head>
+<body>
+    <div id="mainDiv">
+        <div id="header">
+            <h1>STUDENT INFORMATION </h1>
+            
+        </div>
+        <form action="student_info.php" method="post" >
+            <h1> Student Data</h1>
+            <table border="2">
+                <tr>
+                    <td>LRN:</td>
+                    <td colspan="3"><input type="number" required name="lrn_id"></td>
+                </tr>
+                <tr>
+                    <td>Last Name:</td>
+                    <td><input type="text" name="l_name"  pattern="[A-Z]+" required oninput="this.value=this.value.toUpperCase()"></td>
+                    <td>First Name:</td>
+                    <td><input type="number" name="f_name"required oninput="this.value=this.value.toUpperCase()" pattern="[A-Z]+"></td>
+                </tr>
+                <tr>
+                    <td>Middle Name:</td>
+                    <td><input type="text" name="m_name" required oninput="this.value=this.value.toUpperCase()" pattern="[A-Z]+"></td>
+                    <td>Suffix:</td>
+                    <td>
+                        <select name="suffix_name"required>
+                            <option value="none">none</option>
+                            <option value="JR">JR</option>
+                            <option value="SR">SR</option>
+                            <option value="ll">ll</option>
+                            <option value="lll">lll</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>Gender:</td>
+                    <td>
+                        <select name="gender" required>
+                            <option value="" disabled selected>Select Gender</option>
+                            <option value="male">male</option>
+                            <option value="female">JR</option>
+                        </select>
+                    </td>
+                    <td>Birth Date:</td>
+                    <td><input type="date" name="b_date" ></td>
+                </tr>
+                <tr>
+                    <td>Age:</td>
+                    <td><input type="number" name="age" required min="2" max="150"></td>
+                    <td>Birth Place:</td>
+                    <td><input type="text" name="b_place"required ></td>
+                </tr>
+                <tr>
+                    <td>Religion:</td>
+                    <td><input type="text" name="religion" required ></td>
+                    <td>Address</td>
+                    <td><input type="text" name="address" required ></td>
+                </tr>
+                <tr>
+                    <td>Father Name:</td>
+                    <td><input type="text" name="religion" pattern="[A-Z]+" required oninput="this.value=this.value.toUpperCase()" ></td>
+                    <td>Occupation:</td>
+                    <td><input type="text" name="f_occupation" required ></td>
+                </tr>
+                <tr>
+                    <td>Mother Name:</td>
+                    <td><input type="text" name="mother_name" pattern="[A-Z]+" required oninput="this.value=this.value.toUpperCase()" ></td>
+                    <td>Occupation</td>
+                    <td><input type="text" name="m_occupation" required ></td>
+                </tr>
+                <tr>
+                    <td>Guardian:</td>
+                    <td><input type="text" name="guardian" pattern="[A-Z]+" required oninput="this.value=this.value.toUpperCase()" ></td>
+                    <td>Contact Number:</td>
+                    <td><input type="number" name="contact_num" pattern="[0-9]{11}" required ></td>
+                </tr>
+                <tr>
+                    <td>Previous School:</td>
+                    <td><input type="text" name="school_last_attend" pattern="[A-Z]+" required  ></td>
+                    <td>School Type:</td>
+                    <td>  
+                        <select name="school_type" required>
+                            <option value="">Select School Type</option>
+                            <option value="public">Public</option>
+                            <option value="private">Private</option>
+                        </select>
+                    </td>
+                </tr>
+                   <tr>
+                    <td>Year Graduate:</td>
+                    <td><input type="number" name="year_grad" pattern="[0-9]-" required></td>
+                    <td>General_Average:</td>
+                    <td><input type="number" name="gen_ave" required ></td>
+                </tr>
+               
+            </table>
+             <input type="submit" value="Register" name="register">
+                <input type="submit" value="Update" name="update">
+        </form>
+    </div>
+</body>
+</html>

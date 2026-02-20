@@ -1,0 +1,118 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', Arial, sans-serif;
+   
+}
+
+#header {
+    background-color: #006400;
+    color: white;
+    text-align: center;
+    padding: 12px 0;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+#header h1 {
+    font-size: 22px;
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+form {
+    background: #fff;
+    padding: 20px;
+    margin: 20px auto;
+    width: 90%;
+    max-width: 1100px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+form h1 {
+    font-size: 20px;
+    color: #006400;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+input, select {
+    margin: 8px 10px;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+    outline: none;
+}
+input:focus, select:focus {
+    border-color: #006400;
+    box-shadow: 0 0 4px rgba(0,100,0,0.3);
+}
+
+input[type="submit"] {
+    background-color: #006400;
+    color: #fff;
+    border: none;
+    padding: 10px 18px;
+    margin: 12px 5px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+input[type="submit"]:hover {
+    background-color: #004d00;
+}
+
+
+.dTable {
+    width: 95%;
+    margin: 20px auto;
+    background: #fff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    overflow-x: auto;     
+    overflow-y: auto;     
+    max-height: 420px;   
+    padding: 0;           
+    display: block;       
+    position: relative;   
+    box-sizing: border-box;
+}
+
+/* .dTable table {
+    width: 100%;
+    min-width: 1200px;    
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: center;
+    background-color: #fff;
+    table-layout: auto;   
+} */
+.dTable table {
+    width: auto;              
+    min-width: 100%;            
+    border-collapse: collapse;
+    font-size: 14px;
+    text-align: center;
+    background-color: #fff;
+    table-layout: auto;        
+    white-space: nowrap;      
+}
+
+table th, table td {
+    padding: 10px 12px;
+    border: 1px solid #ddd;
+}
+
+table thead {
+    background-color: #006400;
+    color: #fff;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+table tbody tr:nth-child(even) {
+    background-color: #f2f2f2;
+}
+table tbody tr:hover {
+    background-color: #c8e6c9;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
